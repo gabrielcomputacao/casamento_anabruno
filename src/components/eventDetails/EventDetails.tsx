@@ -143,7 +143,7 @@ export default function EventDetails() {
             {/* foto do local */}
             <div className="relative w-full h-56 lg:h-72 rounded-xl overflow-hidden shadow-sm">
               <Image
-                src="anabruno/images/igreja2.jpg"
+                src="/anabruno/images/igreja2.jpg"
                 alt="Igreja São Francisco"
                 fill
                 className="object-cover"

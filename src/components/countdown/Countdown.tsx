@@ -91,7 +91,7 @@ export default function Countdown() {
         </div> */}
 
         {/* cards */}
-        <div className="flex justify-center gap-4 md:gap-8">
+        <div className="flex justify-center gap-1 md:gap-8">
           {timeUnits.map((unit) => (
             <CalendarCard key={unit.label} value={unit.value} label={unit.label} />
           ))}

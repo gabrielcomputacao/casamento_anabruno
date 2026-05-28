@@ -120,7 +120,7 @@ export default function Reception() {
             {/* foto do salão */}
             <div className="relative w-full h-56 lg:h-72 rounded-xl overflow-hidden shadow-sm">
               <Image
-                src="anabruno/images/recantocasamento.jpg"
+                src="/anabruno/images/recantocasamento.jpg"
                 alt="Espaço Vila Verde"
                 fill
                 className="object-cover"

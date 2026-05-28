@@ -52,7 +52,7 @@ export function Modal({
             QR Code PIX
           </p>
           <img
-            src='anabruno/images/pixqrcode.png'
+            src='/anabruno/images/pixqrcode.png'
             alt="QR Code PIX"
             width={180}
             height={180}
